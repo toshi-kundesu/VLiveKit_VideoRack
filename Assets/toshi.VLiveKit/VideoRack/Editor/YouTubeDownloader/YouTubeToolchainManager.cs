@@ -331,19 +331,7 @@ namespace VLiveKit.VideoRack.Editor
 
         private static string ParseSingleChecksum(string text, string assetName)
         {
-            var lines = (text ?? string.Empty).Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
-            for (var i = 0; i < lines.Length; i++)
-            {
-                var line = lines[i].Trim();
-                var hash = ReadLeadingSha256(line);
-                if (hash == null)
-                    continue;
-
-                if (line.Length == 64 || line.IndexOf(assetName, StringComparison.Ordinal) >= 0)
-                    return hash;
-            }
-
-            throw new InvalidDataException("The Deno checksum file was not recognized.");
+            return YouTubeChecksumParser.ParseSingleChecksum(text, assetName);
         }
 
         private static string ReadLeadingSha256(string value)

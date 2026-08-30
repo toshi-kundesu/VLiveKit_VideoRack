@@ -1,0 +1,23 @@
+{
+  "name": "VLiveKit.VideoRack.Editor.Tests",
+  "rootNamespace": "VLiveKit.VideoRack.Editor.Tests",
+  "references": [
+    "VLiveKit.VideoRack.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
